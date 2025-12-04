@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabira Mabirate | Academic Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background: #f0f2f5; color: #333; scroll-behavior: smooth; }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2E8B57);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px 50px 20px;
+      position: relative;
+    }
+
+    header img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid #fff; object-fit: cover; margin-bottom: 20px; }
+    header h1 { font-size: 3em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; }
+
+    nav { background: #333; text-align: center; position: sticky; top: 0; z-index: 1000; }
+    nav a { color: #fff; padding: 15px 25px; display: inline-block; text-decoration: none; font-weight: bold; transition: background 0.3s; }
+    nav a:hover { background: #4CAF50; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    section h2 { color: #4CAF50; margin-bottom: 40px; text-align: center; font-size: 2em; position: relative; }
+    section h2::after { content: ''; display: block; width: 60px; height: 3px; background: #4CAF50; margin: 10px auto 0; border-radius: 2px; }
+
+    .card { background: #fff; padding: 25px; border-radius: 15px; margin-bottom: 30px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.2); }
+    .card h3 { color: #333; margin-bottom: 10px; }
+    .card p { color: #555; }
+
+    .skills-list { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+    .skills-list span { background: #4CAF50; color: #fff; padding: 10px 15px; border-radius: 20px; font-weight: bold; }
+
+    .timeline { position: relative; padding-left: 40px; margin-bottom: 50px; }
+    .timeline::before { content: ''; position: absolute; left: 20px; top: 0; bottom: 0; width: 4px; background: #4CAF50; border-radius: 2px; }
+    .timeline-item { position: relative; margin-bottom: 40px; }
+    .timeline-item::before { content: ''; position: absolute; left: -4px; background: #4CAF50; width: 12px; height: 12px; border-radius: 50%; top: 5px; }
+
+    #downloadBtn { display: block; margin: 20px auto; padding: 12px 25px; font-size: 1em; background: #4CAF50; color: #fff; border: none; border-radius: 25px; cursor: pointer; transition: background 0.3s; }
+    #downloadBtn:hover { background: #45a049; }
+
+    footer { text-align: center; padding: 30px; background: #333; color: #fff; }
+    a.contact-link { color: #4CAF50; text-decoration: none; font-weight: bold; }
+    a.contact-link:hover { text-decoration: underline; }
+
+    .contact-icons a { margin: 0 10px; font-size: 1.5em; color: #4CAF50; transition: color 0.3s; }
+    .contact-icons a:hover { color: #2E8B57; }
+
+    @media(max-width:600px){ header h1 { font-size:2em; } nav a { padding:10px 15px; } header img { width:120px; height:120px; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image/rabi.JPG" alt="Your Name">
+    <h1>RABIRA MABIRATE</h1>
+    <p>IT Student | Jimma University</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button id="downloadBtn">Download PDF</button>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am an IT student at Jimma University with a passion for technology and problem-solving. My goal is to become a versatile professional in networking, data analysis, and web development. I am committed to using my skills to create innovative solutions that benefit my community and contribute to meaningful projects.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="card">
+          <h3>Bachelor of Information Technology | Jimma University</h3>
+          <p>2021 – Present</p>
+          <p><strong>Relevant Coursework:</strong> Computer Networks, Network Security, Database Systems, Data Structures & Algorithms, Web Programming, Software Engineering, Programming Languages, Statistics for IT, Operating Systems</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects / Research</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="card">
+          <h3>Finance Tracker System</h3>
+          <p>Developed a complete system to track income, expenses, and investments, helping users manage their finances efficiently. Included user authentication and detailed reporting features.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="card">
+          <h3>Mobile Application</h3>
+          <p>Designed and implemented a mobile app focused on [Student Registration System]. Developed the front-end and integrated necessary back-end functionalities.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="card">
+          <h3>Residential Management System</h3>
+          <p>Created a management system for residential facilities, including student housing. Features include room allocation, resident tracking, and administrative reporting.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="card">
+          <h3>Research on Dark Web and Hidden Networks</h3>
+          <p>Conducted a research project exploring hidden networks and the dark web, analyzing their structure, accessibility, and security implications. Presented findings in [seminar/paper].</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span>Networking</span>
+      <span>Data Analysis</span>
+      <span>Web Development</span>
+      <span>Problem Solving</span>
+      <span>Programming</span>
+      <span>Research</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact-icons">
+      <a href="mailto:raboko430@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/raboko90" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://t.me/@rabo430" target="_blank"><i class="fab fa-telegram"></i></a>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rabira Mabirate. All Rights Reserved.</p>
+  </footer>
+
+  <!-- html2canvas and jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    const btn = document.getElementById('downloadBtn');
+    btn.addEventListener('click', () => {
+      html2canvas(document.body, {scale: 2}).then(canvas => {
+        const imgData = canvas.toDataURL('image/png');
+        const { jsPDF } = window.jspdf;
+        const pdf = new jsPDF('p', 'mm', 'a4');
+        const pageWidth = pdf.internal.pageSize.getWidth();
+        const pageHeight = pdf.internal.pageSize.getHeight();
+        const imgProps = pdf.getImageProperties(imgData);
+        const pdfHeight = (imgProps.height * pageWidth) / imgProps.width;
+        pdf.addImage(imgData, 'PNG', 0, 0, pageWidth, pdfHeight);
+        pdf.save("Academic_Portfolio.pdf");
+      });
+    });
+  </script>
+
+</body>
+</html>
